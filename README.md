@@ -62,7 +62,7 @@
 
 실습 프로젝트
 
-Singleton 패턴 구현 (TypeScript): private constructor()와 정적 getInstance()로 단일 인스턴스 및 상태 공유를 검증한 실습 (npm install → npx tsx main.ts) · 저장소: 
+Singleton 패턴 구현 (TypeScript): private constructor()와 정적 getInstance()로 단일 인스턴스 및 상태 공유를 검증한 실습 (npm install → npx tsx main.ts) · 저장소: https://github.com/yhj25/singleton
 
 Mini-Todo: React · Vite · Firebase SDK 기반 할 일 목록 실습 · 배포 주소: https://yhj25.github.io/mini-todo/
 
